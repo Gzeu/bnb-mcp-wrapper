@@ -1,0 +1,5 @@
+{
+  "functions": {
+    "pages/api/**": { "maxDuration": 10, "memory": 256 }
+  }
+}
